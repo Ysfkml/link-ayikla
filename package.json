@@ -1,0 +1,17 @@
+{
+  "name": "link-ayikla",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remove common tracking parameters from links before sharing them.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "link-ayikla": "./bin/link-ayikla.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
